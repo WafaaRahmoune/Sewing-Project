@@ -1,0 +1,18 @@
+[0;1;31m×[0m gunicorn.service - gunicorn daemon
+     Loaded: loaded (]8;;file://vmi2843850/etc/systemd/system/gunicorn.service/etc/systemd/system/gunicorn.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;31mfailed[0m (Result: exit-code) since Sat 2025-10-11 18:37:00 CEST; 36s ago
+   Duration: 1.358s
+    Process: 93734 ExecStart=/home/Kadibackendproject/Kadibackendproject/venv/bin/gunicorn --access-logfile - --workers 3 --bind unix:/home/Kadibackendproject/Kadibackendproject/gunicorn.sock config.wsgi:application [0;1;31m(code=exited, status=3)[0m
+   Main PID: 93734 (code=exited, status=3)
+        CPU: 2.823s
+
+Oct 11 18:37:00 vmi2843850 gunicorn[93737]: ImportError: cannot import name 'SocialAccountsLinkGroup' from 'Backendkadi.models' (/home/Kadibackendproject/Kadibackendproject/Backend-Django-Sewing-E-commerce/Backendkadi/models/__init__.py)
+Oct 11 18:37:00 vmi2843850 gunicorn[93737]: [2025-10-11 17:37:00 +0100] [93737] [INFO] Worker exiting (pid: 93737)
+Oct 11 18:37:00 vmi2843850 gunicorn[93734]: [2025-10-11 18:37:00 +0200] [93734] [ERROR] Worker (pid:93735) exited with code 3
+Oct 11 18:37:00 vmi2843850 gunicorn[93734]: [2025-10-11 18:37:00 +0200] [93734] [ERROR] Worker (pid:93736) was sent SIGTERM!
+Oct 11 18:37:00 vmi2843850 gunicorn[93734]: [2025-10-11 18:37:00 +0200] [93734] [ERROR] Worker (pid:93737) was sent SIGTERM!
+Oct 11 18:37:00 vmi2843850 gunicorn[93734]: [2025-10-11 18:37:00 +0200] [93734] [ERROR] Shutting down: Master
+Oct 11 18:37:00 vmi2843850 gunicorn[93734]: [2025-10-11 18:37:00 +0200] [93734] [ERROR] Reason: Worker failed to boot.
+Oct 11 18:37:00 vmi2843850 systemd[1]: [0;1;39m[0;1;31m[0;1;39mgunicorn.service: Main process exited, code=exited, status=3/NOTIMPLEMENTED[0m
+Oct 11 18:37:00 vmi2843850 systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mgunicorn.service: Failed with result 'exit-code'.[0m
+Oct 11 18:37:00 vmi2843850 systemd[1]: gunicorn.service: Consumed 2.823s CPU time.

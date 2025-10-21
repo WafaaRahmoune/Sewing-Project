@@ -1,0 +1,18 @@
+[0;1;31m×[0m gunicorn.service - gunicorn daemon
+     Loaded: loaded (]8;;file://vmi2843850/etc/systemd/system/gunicorn.service/etc/systemd/system/gunicorn.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;31mfailed[0m (Result: exit-code) since Thu 2025-10-09 23:54:48 CEST; 4s ago
+   Duration: 1.287s
+    Process: 49049 ExecStart=/home/Kadibackendproject/Kadibackendproject/venv/bin/gunicorn --access-logfile - --workers 3 --bind unix:/home/Kadibackendproject/Kadibackendproject/gunicorn.sock config.wsgi:application [0;1;31m(code=exited, status=3)[0m
+   Main PID: 49049 (code=exited, status=3)
+        CPU: 2.536s
+
+Oct 09 23:54:47 vmi2843850 gunicorn[49052]: ModuleNotFoundError: No module named 'dj_database_url'
+Oct 09 23:54:47 vmi2843850 gunicorn[49052]: [2025-10-09 23:54:47 +0200] [49052] [INFO] Worker exiting (pid: 49052)
+Oct 09 23:54:48 vmi2843850 gunicorn[49049]: [2025-10-09 23:54:48 +0200] [49049] [ERROR] Worker (pid:49051) exited with code 3
+Oct 09 23:54:48 vmi2843850 gunicorn[49049]: [2025-10-09 23:54:48 +0200] [49049] [ERROR] Worker (pid:49050) was sent SIGTERM!
+Oct 09 23:54:48 vmi2843850 gunicorn[49049]: [2025-10-09 23:54:48 +0200] [49049] [ERROR] Worker (pid:49052) was sent SIGTERM!
+Oct 09 23:54:48 vmi2843850 gunicorn[49049]: [2025-10-09 23:54:48 +0200] [49049] [ERROR] Shutting down: Master
+Oct 09 23:54:48 vmi2843850 gunicorn[49049]: [2025-10-09 23:54:48 +0200] [49049] [ERROR] Reason: Worker failed to boot.
+Oct 09 23:54:48 vmi2843850 systemd[1]: [0;1;39m[0;1;31m[0;1;39mgunicorn.service: Main process exited, code=exited, status=3/NOTIMPLEMENTED[0m
+Oct 09 23:54:48 vmi2843850 systemd[1]: [0;1;38;5;185m[0;1;39m[0;1;38;5;185mgunicorn.service: Failed with result 'exit-code'.[0m
+Oct 09 23:54:48 vmi2843850 systemd[1]: gunicorn.service: Consumed 2.536s CPU time.

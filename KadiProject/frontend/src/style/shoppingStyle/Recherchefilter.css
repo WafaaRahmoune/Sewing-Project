@@ -1,0 +1,253 @@
+.recherche-section {
+  padding: 24px;
+  font-family: 'Cairo', sans-serif;
+  background-color: white;
+  
+}
+.containershop {
+    background-color: #F9F8F8;
+    padding: 30px 0;
+    display: flex;
+    justify-content: center;
+    min-height: 1500px;
+}
+
+.shop-wrapper {
+    background-color: #ffffff;
+    border-radius: 20px;
+    border: 3px solid #e5e5d8;
+    padding: 25px;
+    width: 90%;
+
+    max-width: 1400px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    
+    min-height: 600px;
+}
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 10px;
+  margin-bottom: 25px;
+background-color: white;
+  
+}
+.filter-bar input{
+font-family: 'Cairo';
+background-color: white;
+}
+.filter-btn {
+  padding: 12px 32px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: 600;
+font-family: 'Cairo';
+}
+
+.filter-btn.active {
+  background-color: #182544;
+  color: white;
+}
+
+.search-input {
+  flex-grow: 1;
+  padding: 8px 15px;
+  border-radius: 16px;
+  border: 1px solid #ccc;
+  margin-right: auto;
+  min-width: 360px;
+}
+.espace{
+    width:25%;
+    background-color: white;
+}
+@media (min-width: 822px) {
+  .recherche-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+.containershop{
+  min-height: 800px;
+  
+}
+  
+  .filter-bar {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    gap: 15px;
+  }
+
+  .search-input-wrapper {
+    flex: 1;
+    max-width: 500px;
+    /* limite optionnelle */
+  }
+
+  .filter-buttons-wrapper {
+    display: flex;
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+}
+@media (max-width: 950px) and (min-width: 822px) {
+  .filter-btn {
+      padding: 8px 16px;
+      margin: 2px;
+      font-weight: 400;
+    }
+  
+}
+@media (max-width: 822px) and (min-width: 787px) {
+  
+
+  .filter-btn {
+    padding: 8px 12px;
+    margin: 2px;
+    font-weight: 400;
+  }      
+  
+}
+
+
+@media (max-width: 787px) {
+  .filter-bar {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  /* Wrapper pour centrer la barre de recherche */
+  .search-input-wrapper {
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .search-input {
+    width: 95%;
+    max-width: 500px;
+    min-width: unset;
+    margin: 0 auto;
+    padding: 10px 15px 10px 40px;
+  }
+
+  .search-icon {
+    left: calc((100% - 95%) / 2 + 12px);
+  }
+
+  /* Conteneur avec scroll horizontal pour les boutons */
+  .filter-buttons-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: #182544 #f0f0f0;
+    display: flex;
+    gap: 10px;
+    padding: 10px 5px;
+  }
+
+  /* Styles pour la scrollbar */
+  .filter-buttons-wrapper::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .filter-buttons-wrapper::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 10px;
+  }
+
+  .filter-buttons-wrapper::-webkit-scrollbar-thumb {
+    background: #182544;
+    border-radius: 10px;
+  }
+
+  .filter-buttons-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #0f1a2e;
+  }
+
+  .filter-btn {
+    flex-shrink: 0;
+    padding: 10px 20px;
+    font-size: 14px;
+    white-space: nowrap;
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .shop-wrapper {
+    border: none;
+    border-radius: 0;
+    padding: 15px;
+  }
+
+  .recherche-section {
+    padding: 15px;
+  }
+
+  .search-input-wrapper {
+    width: 100%;
+  }
+
+  .search-input {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 15px 10px 40px;
+  }
+
+  .search-icon {
+    left: 12px;
+  }
+
+  .filter-btn {
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 397px) {
+  .search-input {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .filter-btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+}
+
+.search-input-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 15px 8px 40px;
+  border-radius: 16px;
+  border: 1px solid #ccc;
+  font-family: 'Cairo', sans-serif;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+  font-size: 16px;
+  pointer-events: none;
+}
