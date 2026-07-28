@@ -9,7 +9,7 @@
 
 A connected sewing platform that bridges **seamstresses** and **investors** to deliver ready-to-wear or custom-made garments to clients, with built-in **dropshipping** and **affiliate marketing**, all in a user-friendly interface. The platform earned an official **quality label**.
 
-**Live demo:** [kadi-inv.store](https://kadi-inv.store)
+**Website:** [kadi-inv.store](https://kadi-inv.store)
 
 ## Overview
 
